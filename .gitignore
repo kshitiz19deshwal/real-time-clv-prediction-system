@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+venv/
+env/
+
+# Data & outputs (optional but recommended)
+data/live_transactions.csv
+outputs/
+
+# OS
+.DS_Store
+Thumbs.db
